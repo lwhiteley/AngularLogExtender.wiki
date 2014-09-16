@@ -1,10 +1,4 @@
-######Output:
-```
-Dec-08-2013-1:00:47PM >>  CONFIG: LOGGING ENABLED GLOBALLY
-Dec-08-2013-1:00:47PM::CoreController >>  Advanced Log Extender Example: Use Case 1
-```
-
-###Use Case 2: Disable Logging within a specific Component
+###Disable Logging within a specific Component
 This example is used to disable logging to the console from a specific component. The new instance must be re-assigned to the $log object to take effect.
 
 #####Eg 1.
@@ -34,7 +28,7 @@ Dec-08-2013-1:08:34PM >>  CONFIG: LOGGING ENABLED GLOBALLY
 Dec-08-2013-1:08:34PM >> [OVERRIDE] LOGGING DISABLED - $log disabled for this instance
 ```
 
-###Use Case 3: Enable Logging within a specific Component
+### Enable Logging within a specific Component
 For this override to work, Debugging must be globally disabled. The practical use for this scenario is when you want to enable logging for a specific component in production to see the logs there.
 #####Eg 1.
 ```javascript
@@ -47,30 +41,4 @@ app.controller('CoreController', ['$scope','$log', function($scope, $log) {
 ```
 Dec-08-2013-1:20:56PM >> [OVERRIDE] LOGGING ENABLED - $log enabled for CoreController
 Dec-08-2013-1:20:56PM::CoreController >>  Advanced Log Extender Example: Use Case 3: Eg 1
-```
-
-#####Eg 2.
-Setting the override without the class name
-```javascript
-app.controller('CoreController', ['$scope','$log', function($scope, $log) {
-      $log = $log.getInstance(true);
-      $log.log("Advanced Log Extender Example: Use Case 3: Eg 2");
-}]);
-```
-######Output:
-```
-Dec-08-2013-1:20:56PM >> [OVERRIDE] LOGGING ENABLED - $log enabled for this instance
-Dec-08-2013-1:20:56PM >>  Advanced Log Extender Example: Use Case 3: Eg 2
-```
-
-###Use Case 4: Configure only specific methods to print to the console
-This scenario is helpful when you want to only allow specific types of log messages to be sent to the console in a
-particular environment. For eg. Say we want to only allow error logs to be seen in production, then the following configuration will
-produce this result.
-#####Eg 1.
-```javascript
-app.config(['logExProvider', function(logExProvider) {
-    logExProvider.enableLogging(true);
-    logExProvider.restrictLogMethods(['error']);
-}]);
 ```
