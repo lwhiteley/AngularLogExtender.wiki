@@ -1,3 +1,1 @@
-AngularLogExtender |
-License: MIT |
-Made with :green_heart:
+[AngularLogExtender](https://github.com/lwhiteley/AngularLogExtender) |   License: MIT |   Made with :green_heart:
