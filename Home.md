@@ -11,5 +11,6 @@ Jump right in!
 ========================
 
 ***Health:*** [![Build Status](https://travis-ci.org/lwhiteley/AngularLogExtender.svg?branch=master)](https://travis-ci.org/lwhiteley/AngularLogExtender)
-[![Coverage Status](https://coveralls.io/repos/ferronrsmith/AngularLogExtender/badge.png)](https://coveralls.io/r/ferronrsmith/AngularLogExtender)
+
+[![Coverage Status](https://coveralls.io/repos/github/ferronrsmith/AngularLogExtender/badge.svg?branch=master)](https://coveralls.io/github/ferronrsmith/AngularLogExtender?branch=master)
 ========================
